@@ -102,7 +102,7 @@ blocks:
   id: variable
   parameters:
     comment: ''
-    value: '-10'
+    value: '5'
   states:
     bus_sink: false
     bus_source: false
@@ -138,7 +138,7 @@ blocks:
   id: variable
   parameters:
     comment: ''
-    value: '1'
+    value: '0'
   states:
     bus_sink: false
     bus_source: false
@@ -186,7 +186,7 @@ blocks:
   id: variable
   parameters:
     comment: ''
-    value: '1'
+    value: '0'
   states:
     bus_sink: false
     bus_source: false
