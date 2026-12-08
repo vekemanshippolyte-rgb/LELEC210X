@@ -14,7 +14,7 @@
 #define INIT_N_PACKETS 100 // number of packets transmitted for each Tx power level
 
 #define PAYLOAD_LEN 100 // payload length of the transmitted packets
-#define PACKET_DELAY 1000 // delay between two packets, in milliseconds
+#define PACKET_DELAY 200 // delay between two packets, in milliseconds
 
 // Behavior
 #define BLINK_LED    1 // enable the toggling of the led between each packet transmission

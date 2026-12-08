@@ -61,7 +61,7 @@ blocks:
     bus_structure: null
     coordinate: [16, 712.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: Enable_detection
   id: variable
   parameters:
@@ -71,9 +71,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [0, 104.0]
+    coordinate: [72, 120.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: EsN0_max
   id: variable
   parameters:
@@ -85,7 +85,7 @@ blocks:
     bus_structure: null
     coordinate: [432, 204.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: EsN0_max
   id: variable
   parameters:
@@ -97,7 +97,7 @@ blocks:
     bus_structure: null
     coordinate: [24, 624.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: EsN0_min
   id: variable
   parameters:
@@ -109,7 +109,7 @@ blocks:
     bus_structure: null
     coordinate: [432, 116.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: EsN0_min
   id: variable
   parameters:
@@ -121,7 +121,7 @@ blocks:
     bus_structure: null
     coordinate: [24, 624.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: IP_addr
   id: variable
   parameters:
@@ -133,19 +133,19 @@ blocks:
     bus_structure: null
     coordinate: [528, 620.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: Ideal_CFO
   id: variable
   parameters:
     comment: ''
-    value: '0'
+    value: '1'
   states:
     bus_sink: false
     bus_source: false
     bus_structure: null
     coordinate: [808, 120.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: Ideal_CFO
   id: variable
   parameters:
@@ -157,7 +157,7 @@ blocks:
     bus_structure: null
     coordinate: [24, 624.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: Ideal_Detector
   id: variable
   parameters:
@@ -169,7 +169,7 @@ blocks:
     bus_structure: null
     coordinate: [896, 120.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: Ideal_Detector
   id: variable
   parameters:
@@ -181,19 +181,19 @@ blocks:
     bus_structure: null
     coordinate: [24, 624.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: Ideal_STO
   id: variable
   parameters:
     comment: ''
-    value: '0'
+    value: '1'
   states:
     bus_sink: false
     bus_source: false
     bus_structure: null
     coordinate: [712, 120.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: Ideal_STO
   id: variable
   parameters:
@@ -205,7 +205,7 @@ blocks:
     bus_structure: null
     coordinate: [24, 624.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: LPF_ENBW
   id: variable
   parameters:
@@ -253,7 +253,7 @@ blocks:
     bus_structure: null
     coordinate: [336, 204.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: Npackets
   id: variable
   parameters:
@@ -265,7 +265,7 @@ blocks:
     bus_structure: null
     coordinate: [24, 624.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: Preamble_filter_len
   id: variable
   parameters:
@@ -294,7 +294,7 @@ blocks:
     bus_structure: null
     coordinate: [552, 960.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: Print_packet_info
   id: variable
   parameters:
@@ -304,9 +304,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [144, 144.0]
+    coordinate: [112, 100.0]
     rotation: 0
-    state: enabled
+    state: disabled
 - name: Reduce_print
   id: variable_qtgui_check_box
   parameters:
@@ -323,7 +323,7 @@ blocks:
     bus_structure: null
     coordinate: [688, 960.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: Reduce_print
   id: variable
   parameters:
@@ -333,9 +333,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [168, 24.0]
+    coordinate: [208, 28.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: Simulation
   id: variable
   parameters:
@@ -347,7 +347,7 @@ blocks:
     bus_structure: null
     coordinate: [1208, 772.0]
     rotation: 0
-    state: disabled
+    state: enabled
 - name: Simulation
   id: variable
   parameters:
@@ -359,7 +359,7 @@ blocks:
     bus_structure: null
     coordinate: [1176, 252.0]
     rotation: 0
-    state: enabled
+    state: disabled
 - name: Tag_delay
   id: variable
   parameters:
@@ -392,14 +392,14 @@ blocks:
     gui_hint: ''
     label: Carrier Freq.
     type: real
-    value: 880.009e6
+    value: 860e6
   states:
     bus_sink: false
     bus_source: false
     bus_structure: null
     coordinate: [816, 732.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: common_params
   id: variable
   parameters:
@@ -465,7 +465,7 @@ blocks:
     bus_structure: null
     coordinate: [816, 628.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: expected_payload
   id: variable
   parameters:
@@ -477,7 +477,7 @@ blocks:
     bus_structure: null
     coordinate: [976, 624.0]
     rotation: 0
-    state: disabled
+    state: enabled
 - name: expected_payload
   id: variable
   parameters:
@@ -487,9 +487,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [344, 48.0]
+    coordinate: [152, 100.0]
     rotation: 0
-    state: enabled
+    state: disabled
 - name: export_file_name
   id: variable
   parameters:
@@ -542,14 +542,14 @@ blocks:
   id: variable
   parameters:
     comment: ''
-    value: '15'
+    value: '20'
   states:
     bus_sink: false
     bus_source: false
     bus_structure: null
     coordinate: [336, 120.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: n_EsN0
   id: variable
   parameters:
@@ -561,7 +561,7 @@ blocks:
     bus_structure: null
     coordinate: [24, 624.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: noiseQuery
   id: variable_qtgui_push_button
   parameters:
@@ -578,7 +578,7 @@ blocks:
     bus_structure: null
     coordinate: [392, 960.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: noiseQuery
   id: variable
   parameters:
@@ -588,9 +588,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [248, 96.0]
+    coordinate: [128, 84.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: noise_std
   id: variable
   parameters:
@@ -602,7 +602,7 @@ blocks:
     bus_structure: null
     coordinate: [400, 396.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: noise_std
   id: variable
   parameters:
@@ -614,7 +614,7 @@ blocks:
     bus_structure: null
     coordinate: [24, 624.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: oversampling
   id: variable
   parameters:
@@ -650,7 +650,7 @@ blocks:
     bus_structure: null
     coordinate: [552, 120.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: payload_seed
   id: variable
   parameters:
@@ -662,7 +662,7 @@ blocks:
     bus_structure: null
     coordinate: [24, 624.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: preamble_len
   id: variable
   parameters:
@@ -686,7 +686,7 @@ blocks:
     bus_structure: null
     coordinate: [552, 204.0]
     rotation: 180
-    state: enabled
+    state: disabled
 - name: random_payload
   id: variable
   parameters:
@@ -698,7 +698,7 @@ blocks:
     bus_structure: null
     coordinate: [16, 828.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: receiver_bw
   id: variable_qtgui_chooser
   parameters:
@@ -730,7 +730,7 @@ blocks:
     bus_structure: null
     coordinate: [208, 944.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: rx_gain
   id: variable_qtgui_range
   parameters:
@@ -750,18 +750,6 @@ blocks:
     bus_source: false
     bus_structure: null
     coordinate: [680, 624.0]
-    rotation: 180
-    state: disabled
-- name: rx_gain
-  id: variable
-  parameters:
-    comment: ''
-    value: '0'
-  states:
-    bus_sink: false
-    bus_source: false
-    bus_structure: null
-    coordinate: [80, 120.0]
     rotation: 180
     state: enabled
 - name: rxdfe_cutoff_config
@@ -794,7 +782,7 @@ blocks:
     bus_structure: null
     coordinate: [16, 944.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: samp_rate
   id: variable
   parameters:
@@ -844,7 +832,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1184, 1688.0]
+    coordinate: [1192, 1688.0]
     rotation: 0
     state: enabled
 - name: LELEC210X_packet_generator_0_0
@@ -874,9 +862,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [56, 212.0]
+    coordinate: [56, 204.0]
     rotation: 0
-    state: enabled
+    state: disabled
 - name: LELEC210X_packet_parser_0
   id: LELEC210X_packet_parser
   parameters:
@@ -934,7 +922,6 @@ blocks:
     maxoutbuf: '4096'
     minoutbuf: '4096'
     query: noiseQuery
-    rx_gain: rx_gain
     sim_tag_delay: Tag_delay
     simulation: Simulation
     threshold: (detection_threshold if Simulation else detection_threshold_qt)
@@ -971,7 +958,7 @@ blocks:
     bus_structure: null
     coordinate: [200, 620.0]
     rotation: 180
-    state: disabled
+    state: enabled
 - name: LELEC210X_synchronization_0
   id: LELEC210X_synchronization
   parameters:
@@ -1011,7 +998,7 @@ blocks:
     bus_structure: null
     coordinate: [568, 824.0]
     rotation: 0
-    state: disabled
+    state: enabled
 - name: analog_noise_source_x_0_1
   id: analog_noise_source_x
   parameters:
@@ -1030,7 +1017,7 @@ blocks:
     bus_structure: null
     coordinate: [552, 364.0]
     rotation: 0
-    state: enabled
+    state: disabled
 - name: blocks_add_xx_0
   id: blocks_add_xx
   parameters:
@@ -1048,7 +1035,7 @@ blocks:
     bus_structure: null
     coordinate: [880, 328.0]
     rotation: 0
-    state: enabled
+    state: disabled
 - name: blocks_throttle2_0
   id: blocks_throttle2
   parameters:
@@ -1069,7 +1056,7 @@ blocks:
     bus_structure: null
     coordinate: [792, 848.0]
     rotation: 0
-    state: disabled
+    state: enabled
 - name: import_0
   id: import
   parameters:
@@ -1119,7 +1106,7 @@ blocks:
     bus_structure: null
     coordinate: [40, 24.0]
     rotation: 0
-    state: enabled
+    state: disabled
 - name: note_0_0
   id: note
   parameters:
@@ -1347,7 +1334,7 @@ blocks:
     bus_structure: null
     coordinate: [1104, 32.0]
     rotation: 0
-    state: enabled
+    state: disabled
 - name: note_0_2_0_0
   id: note
   parameters:
@@ -1741,7 +1728,7 @@ blocks:
     bus_structure: null
     coordinate: [1376, 904.0]
     rotation: 0
-    state: disabled
+    state: enabled
 - name: virtual_sink_0
   id: virtual_sink
   parameters:
@@ -1754,7 +1741,7 @@ blocks:
     bus_structure: null
     coordinate: [1152, 336.0]
     rotation: 0
-    state: enabled
+    state: disabled
 - name: virtual_sink_0_0
   id: virtual_sink
   parameters:
@@ -1793,7 +1780,7 @@ blocks:
     bus_structure: null
     coordinate: [1184, 856.0]
     rotation: 0
-    state: disabled
+    state: enabled
 - name: virtual_sink_0_1_0
   id: virtual_sink
   parameters:
@@ -1845,7 +1832,7 @@ blocks:
     bus_structure: null
     coordinate: [832, 936.0]
     rotation: 0
-    state: disabled
+    state: enabled
 - name: virtual_source_0_1_0
   id: virtual_source
   parameters:
@@ -1858,7 +1845,7 @@ blocks:
     bus_structure: null
     coordinate: [824, 1040.0]
     rotation: 0
-    state: disabled
+    state: enabled
 - name: zeromq_pub_sink_0
   id: zeromq_pub_sink
   parameters:
@@ -1880,7 +1867,7 @@ blocks:
     bus_structure: null
     coordinate: [1176, 1000.0]
     rotation: 0
-    state: disabled
+    state: enabled
 
 connections:
 - [LELEC210X_demodulation_0, '0', virtual_sink_0_0, '0']
